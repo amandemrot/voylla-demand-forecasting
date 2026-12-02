@@ -1,4 +1,4 @@
-\# Demand Forecasting \& Pricing Analytics (E-commerce Jewellery)
+# Demand Forecasting \& Pricing Analytics (E-commerce Jewellery)
 
 
 
