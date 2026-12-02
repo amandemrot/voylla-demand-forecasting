@@ -1,0 +1,307 @@
+category,discount_pct,revenue_index,profit_index
+Bangles & Bracelets,0,1.0,1.0
+Bangles & Bracelets,1,1.009,1.004
+Bangles & Bracelets,2,1.018,1.009
+Bangles & Bracelets,3,1.027,1.013
+Bangles & Bracelets,4,1.036,1.017
+Bangles & Bracelets,5,1.045,1.022
+Bangles & Bracelets,6,1.055,1.026
+Bangles & Bracelets,7,1.064,1.03
+Bangles & Bracelets,8,1.074,1.034
+Bangles & Bracelets,9,1.084,1.039
+Bangles & Bracelets,10,1.095,1.043
+Bangles & Bracelets,11,1.105,1.047
+Bangles & Bracelets,12,1.116,1.051
+Bangles & Bracelets,13,1.127,1.055
+Bangles & Bracelets,14,1.138,1.059
+Bangles & Bracelets,15,1.15,1.063
+Bangles & Bracelets,16,1.162,1.067
+Bangles & Bracelets,17,1.174,1.071
+Bangles & Bracelets,18,1.186,1.075
+Bangles & Bracelets,19,1.199,1.078
+Bangles & Bracelets,20,1.212,1.082
+Bangles & Bracelets,21,1.225,1.085
+Bangles & Bracelets,22,1.238,1.089
+Bangles & Bracelets,23,1.252,1.092
+Bangles & Bracelets,24,1.266,1.095
+Bangles & Bracelets,25,1.281,1.098
+Bangles & Bracelets,26,1.296,1.1
+Bangles & Bracelets,27,1.311,1.103
+Bangles & Bracelets,28,1.326,1.105
+Bangles & Bracelets,29,1.343,1.108
+Bangles & Bracelets,30,1.359,1.109
+Bangles & Bracelets,31,1.376,1.111
+Bangles & Bracelets,32,1.393,1.112
+Bangles & Bracelets,33,1.411,1.113
+Bangles & Bracelets,34,1.43,1.114
+Bangles & Bracelets,35,1.448,1.114
+Bangles & Bracelets,36,1.468,1.114
+Bangles & Bracelets,37,1.488,1.113
+Bangles & Bracelets,38,1.508,1.112
+Bangles & Bracelets,39,1.53,1.111
+Bangles & Bracelets,40,1.552,1.108
+Bangles & Bracelets,41,1.574,1.105
+Bangles & Bracelets,42,1.598,1.102
+Bangles & Bracelets,43,1.622,1.097
+Bangles & Bracelets,44,1.646,1.092
+Bangles & Bracelets,45,1.672,1.086
+Bangles & Bracelets,46,1.699,1.079
+Bangles & Bracelets,47,1.726,1.07
+Bangles & Bracelets,48,1.755,1.061
+Bangles & Bracelets,49,1.784,1.05
+Bangles & Bracelets,50,1.815,1.037
+Earrings,0,1.0,1.0
+Earrings,1,1.009,1.005
+Earrings,2,1.019,1.01
+Earrings,3,1.029,1.015
+Earrings,4,1.039,1.021
+Earrings,5,1.049,1.026
+Earrings,6,1.06,1.031
+Earrings,7,1.071,1.036
+Earrings,8,1.082,1.041
+Earrings,9,1.093,1.046
+Earrings,10,1.104,1.052
+Earrings,11,1.116,1.057
+Earrings,12,1.128,1.062
+Earrings,13,1.14,1.067
+Earrings,14,1.152,1.072
+Earrings,15,1.165,1.077
+Earrings,16,1.178,1.082
+Earrings,17,1.191,1.087
+Earrings,18,1.205,1.092
+Earrings,19,1.219,1.097
+Earrings,20,1.233,1.101
+Earrings,21,1.248,1.106
+Earrings,22,1.263,1.11
+Earrings,23,1.278,1.115
+Earrings,24,1.294,1.119
+Earrings,25,1.311,1.123
+Earrings,26,1.327,1.127
+Earrings,27,1.344,1.131
+Earrings,28,1.362,1.135
+Earrings,29,1.38,1.138
+Earrings,30,1.398,1.141
+Earrings,31,1.417,1.144
+Earrings,32,1.437,1.147
+Earrings,33,1.457,1.15
+Earrings,34,1.478,1.152
+Earrings,35,1.499,1.153
+Earrings,36,1.521,1.154
+Earrings,37,1.544,1.155
+Earrings,38,1.567,1.156
+Earrings,39,1.591,1.155
+Earrings,40,1.616,1.155
+Earrings,41,1.642,1.153
+Earrings,42,1.669,1.151
+Earrings,43,1.696,1.148
+Earrings,44,1.725,1.144
+Earrings,45,1.754,1.139
+Earrings,46,1.785,1.133
+Earrings,47,1.816,1.126
+Earrings,48,1.849,1.118
+Earrings,49,1.883,1.108
+Earrings,50,1.919,1.096
+Necklace Sets,0,1.0,1.0
+Necklace Sets,1,1.007,1.003
+Necklace Sets,2,1.015,1.006
+Necklace Sets,3,1.022,1.009
+Necklace Sets,4,1.03,1.012
+Necklace Sets,5,1.038,1.015
+Necklace Sets,6,1.046,1.018
+Necklace Sets,7,1.054,1.02
+Necklace Sets,8,1.063,1.023
+Necklace Sets,9,1.071,1.026
+Necklace Sets,10,1.08,1.029
+Necklace Sets,11,1.089,1.031
+Necklace Sets,12,1.098,1.034
+Necklace Sets,13,1.107,1.036
+Necklace Sets,14,1.116,1.039
+Necklace Sets,15,1.126,1.041
+Necklace Sets,16,1.136,1.043
+Necklace Sets,17,1.146,1.045
+Necklace Sets,18,1.156,1.047
+Necklace Sets,19,1.166,1.049
+Necklace Sets,20,1.177,1.051
+Necklace Sets,21,1.188,1.052
+Necklace Sets,22,1.199,1.054
+Necklace Sets,23,1.21,1.055
+Necklace Sets,24,1.222,1.056
+Necklace Sets,25,1.234,1.057
+Necklace Sets,26,1.246,1.058
+Necklace Sets,27,1.258,1.059
+Necklace Sets,28,1.271,1.059
+Necklace Sets,29,1.284,1.059
+Necklace Sets,30,1.297,1.059
+Necklace Sets,31,1.311,1.059
+Necklace Sets,32,1.325,1.058
+Necklace Sets,33,1.34,1.057
+Necklace Sets,34,1.354,1.055
+Necklace Sets,35,1.37,1.053
+Necklace Sets,36,1.385,1.051
+Necklace Sets,37,1.401,1.048
+Necklace Sets,38,1.418,1.045
+Necklace Sets,39,1.435,1.041
+Necklace Sets,40,1.452,1.037
+Necklace Sets,41,1.47,1.032
+Necklace Sets,42,1.488,1.026
+Necklace Sets,43,1.507,1.02
+Necklace Sets,44,1.527,1.013
+Necklace Sets,45,1.547,1.005
+Necklace Sets,46,1.568,0.996
+Necklace Sets,47,1.59,0.985
+Necklace Sets,48,1.612,0.974
+Necklace Sets,49,1.635,0.962
+Necklace Sets,50,1.659,0.948
+Pendants,0,1.0,1.0
+Pendants,1,1.007,1.002
+Pendants,2,1.014,1.005
+Pendants,3,1.021,1.007
+Pendants,4,1.028,1.009
+Pendants,5,1.035,1.012
+Pendants,6,1.042,1.014
+Pendants,7,1.05,1.016
+Pendants,8,1.057,1.018
+Pendants,9,1.065,1.02
+Pendants,10,1.073,1.022
+Pendants,11,1.081,1.024
+Pendants,12,1.089,1.026
+Pendants,13,1.098,1.027
+Pendants,14,1.106,1.029
+Pendants,15,1.115,1.031
+Pendants,16,1.124,1.032
+Pendants,17,1.133,1.034
+Pendants,18,1.142,1.035
+Pendants,19,1.152,1.036
+Pendants,20,1.161,1.037
+Pendants,21,1.171,1.038
+Pendants,22,1.181,1.038
+Pendants,23,1.191,1.039
+Pendants,24,1.202,1.039
+Pendants,25,1.213,1.039
+Pendants,26,1.224,1.039
+Pendants,27,1.235,1.039
+Pendants,28,1.246,1.038
+Pendants,29,1.258,1.038
+Pendants,30,1.27,1.037
+Pendants,31,1.282,1.035
+Pendants,32,1.295,1.034
+Pendants,33,1.308,1.032
+Pendants,34,1.321,1.029
+Pendants,35,1.335,1.027
+Pendants,36,1.349,1.023
+Pendants,37,1.363,1.02
+Pendants,38,1.378,1.016
+Pendants,39,1.393,1.011
+Pendants,40,1.408,1.006
+Pendants,41,1.424,1.0
+Pendants,42,1.44,0.993
+Pendants,43,1.457,0.986
+Pendants,44,1.475,0.978
+Pendants,45,1.493,0.969
+Pendants,46,1.511,0.959
+Pendants,47,1.53,0.949
+Pendants,48,1.55,0.937
+Pendants,49,1.57,0.924
+Pendants,50,1.591,0.909
+Rings,0,1.0,1.0
+Rings,1,1.012,1.007
+Rings,2,1.024,1.015
+Rings,3,1.036,1.022
+Rings,4,1.048,1.029
+Rings,5,1.061,1.037
+Rings,6,1.074,1.044
+Rings,7,1.087,1.052
+Rings,8,1.101,1.06
+Rings,9,1.115,1.067
+Rings,10,1.129,1.075
+Rings,11,1.143,1.083
+Rings,12,1.158,1.091
+Rings,13,1.174,1.099
+Rings,14,1.189,1.106
+Rings,15,1.206,1.114
+Rings,16,1.222,1.122
+Rings,17,1.239,1.13
+Rings,18,1.256,1.138
+Rings,19,1.274,1.146
+Rings,20,1.293,1.154
+Rings,21,1.311,1.162
+Rings,22,1.331,1.17
+Rings,23,1.351,1.178
+Rings,24,1.371,1.186
+Rings,25,1.392,1.193
+Rings,26,1.414,1.201
+Rings,27,1.436,1.208
+Rings,28,1.459,1.216
+Rings,29,1.483,1.223
+Rings,30,1.507,1.23
+Rings,31,1.532,1.237
+Rings,32,1.558,1.244
+Rings,33,1.585,1.25
+Rings,34,1.613,1.257
+Rings,35,1.641,1.262
+Rings,36,1.671,1.268
+Rings,37,1.701,1.273
+Rings,38,1.733,1.278
+Rings,39,1.766,1.282
+Rings,40,1.799,1.285
+Rings,41,1.835,1.288
+Rings,42,1.871,1.29
+Rings,43,1.909,1.292
+Rings,44,1.948,1.292
+Rings,45,1.989,1.291
+Rings,46,2.031,1.29
+Rings,47,2.075,1.287
+Rings,48,2.121,1.282
+Rings,49,2.169,1.276
+Rings,50,2.219,1.268
+Watches,0,1.0,1.0
+Watches,1,1.002,0.998
+Watches,2,1.004,0.995
+Watches,3,1.006,0.992
+Watches,4,1.008,0.99
+Watches,5,1.01,0.987
+Watches,6,1.012,0.984
+Watches,7,1.014,0.981
+Watches,8,1.016,0.978
+Watches,9,1.018,0.975
+Watches,10,1.02,0.972
+Watches,11,1.022,0.968
+Watches,12,1.025,0.965
+Watches,13,1.027,0.961
+Watches,14,1.029,0.957
+Watches,15,1.031,0.953
+Watches,16,1.034,0.949
+Watches,17,1.036,0.945
+Watches,18,1.038,0.941
+Watches,19,1.041,0.936
+Watches,20,1.043,0.932
+Watches,21,1.046,0.927
+Watches,22,1.048,0.922
+Watches,23,1.051,0.916
+Watches,24,1.054,0.911
+Watches,25,1.056,0.905
+Watches,26,1.059,0.899
+Watches,27,1.062,0.893
+Watches,28,1.064,0.887
+Watches,29,1.067,0.88
+Watches,30,1.07,0.874
+Watches,31,1.073,0.866
+Watches,32,1.076,0.859
+Watches,33,1.079,0.851
+Watches,34,1.082,0.843
+Watches,35,1.085,0.835
+Watches,36,1.088,0.826
+Watches,37,1.092,0.817
+Watches,38,1.095,0.807
+Watches,39,1.098,0.797
+Watches,40,1.102,0.787
+Watches,41,1.105,0.776
+Watches,42,1.109,0.765
+Watches,43,1.113,0.753
+Watches,44,1.116,0.741
+Watches,45,1.12,0.727
+Watches,46,1.124,0.714
+Watches,47,1.128,0.699
+Watches,48,1.132,0.684
+Watches,49,1.136,0.669
+Watches,50,1.141,0.652

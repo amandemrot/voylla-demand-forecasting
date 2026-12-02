@@ -1,0 +1,25 @@
+{
+  "test_weeks": 12,
+  "test_start": "2025-10-06",
+  "model_wape_pct": 18.08676623254058,
+  "naive_last_week_wape_pct": 44.50028312570781,
+  "per_category_wape_pct": {
+    "Bangles & Bracelets": 11.239520410031117,
+    "Earrings": 22.169648106156046,
+    "Necklace Sets": 9.829061802509042,
+    "Pendants": 28.4517186083804,
+    "Rings": 14.77022343091772,
+    "Watches": 17.682152830667683
+  },
+  "naive_last_year_wape_pct": 53.79742355605889,
+  "top_features": {
+    "avg_discount": 0.328,
+    "roll_4": 0.305,
+    "lag_1": 0.102,
+    "category_Earrings": 0.072,
+    "category_Watches": 0.038,
+    "lag_2": 0.033
+  },
+  "assumed_unit_cost_ratio": 0.3,
+  "data": "simulated"
+}
