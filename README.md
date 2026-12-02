@@ -17,8 +17,7 @@ recommends profit-maximising discount levels, with a Streamlit dashboard.
 > that has the columns `date, category, mrp, discount, units, revenue`.
 
 
-
-\## What it does
+# What it does
 
 1\. Simulates two years of daily sales for 6 jewellery categories and stores them in \*\*SQLite\*\*
 
@@ -35,8 +34,7 @@ recommends profit-maximising discount levels, with a Streamlit dashboard.
 7\. Shows everything in a \*\*Streamlit dashboard\*\*
 
 
-
-\## Run it
+# Run it
 
 ```bash
 
